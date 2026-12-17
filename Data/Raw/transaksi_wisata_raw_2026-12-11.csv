@@ -1,4 +1,4 @@
-ID Transaksi,Tanggal,Nama Destinasi,Kategori,Asal Pengunjung,Jumlah Pengunjung,Pendapatan (Rp),Ulasan,Keterangan
+transaksi_wisata_raw_2026-12-11.csvID Transaksi,Tanggal,Nama Destinasi,Kategori,Asal Pengunjung,Jumlah Pengunjung,Pendapatan (Rp),Ulasan,Keterangan
 50,2026-02-19,Ubud Palace,Budaya,domestik,226,Rp 4.854.964,Pelayanan kurang ramah :(,
 12,12/01/2026,Sanur,,Mancanegara,364,2519169," parkir penuh, tapi pemandangan indah ",
 28,2026-01-28,Sanur,,DOMESTIK,281,688654," parkir penuh, tapi pemandangan indah ",
