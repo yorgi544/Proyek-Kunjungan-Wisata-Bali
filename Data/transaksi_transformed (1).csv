@@ -1,0 +1,6 @@
+tanggal,nama_destinasi,asal_pengunjung,kategori,ulasan,jumlah_pengunjung,pendapatan,asal_pengunjung_raw,tahun,bulan,kuartal,hari,minggu_ke,akhir_pekan,ulasan_bersih,ulasan_token,jumlah_kata,pendapatan_per_pengunjung,segmen_kunjungan,pengunjung_ma7,delta_pengunjung,pengunjung_minmax,pengunjung_z
+2026-01-01,Pantai Kuta,Mancanegara,Tiket,Bagus!,319,4911643,Asing,2026,1,1,Thursday,1,False,bagus,bagus,1,15397.0,Sangat Ramai,319.0,,0.788,0.362
+2026-01-02,Sanur,Domestik,Tiket,Biasa saja,391,4493763,DOMESTIK,2026,1,1,Friday,1,False,biasa saja,biasa saja,2,11493.0,Sangat Ramai,355.0,72.0,1.0,0.908
+2026-01-03,Tanah Lot,Mancanegara,Tiket,Kurang puas,51,1061769,Mancanegara,2026,1,1,Saturday,1,True,kurang puas,kurang puas,2,20819.0,Sepi,253.7,-340.0,0.0,-1.669
+2026-01-04,Ubud Palace,Domestik,Tiket,Sangat ramah,337,3546925,domestik,2026,1,1,Sunday,1,True,sangat ramah,ramah,1,10525.0,Sangat Ramai,274.5,286.0,0.841,0.499
+2026-01-05,Pantai Kuta,Mancanegara,Tiket,Indah sekali,258,815280,mancanegara ,2026,1,1,Monday,2,False,indah sekali,indah,1,3160.0,Ramai,271.2,-79.0,0.609,-0.1
